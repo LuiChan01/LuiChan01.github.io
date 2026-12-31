@@ -8,17 +8,18 @@
   width: 100%;
   max-width: 680px;
   margin: 35px 0;
+  display: block;
 }
 
 .hubspot-form-wrapper .hs-form-frame {
   width: 100%;
-  min-height: 400px;
+  min-height: 450px;
 }
 
-/* Responsive form */
 @media (max-width: 768px) {
   .hubspot-form-wrapper {
+    width: 100%;
     max-width: 100%;
-    margin: 24px 0;
+    margin: 25px 0;
   }
 }
