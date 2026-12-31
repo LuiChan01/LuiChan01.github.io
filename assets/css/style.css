@@ -4,22 +4,24 @@
 
 /* HubSpot Contact Form Integration */
 
+/* Let the column grow so the form isn't squeezed to 400px; keep the text narrow */
+.contact-copy {
+  max-width: 680px;
+  min-width: 0;
+}
+
+.contact-copy > p {
+  max-width: 400px;
+}
+
+/* HubSpot sets the form's height itself, so no fixed height is needed */
 .hubspot-form-wrapper {
   width: 100%;
-  max-width: 680px;
   margin: 35px 0;
-  display: block;
 }
 
-.hubspot-form-wrapper .hs-form-frame {
-  width: 100%;
-  min-height: 450px;
-}
-
-@media (max-width: 768px) {
+@media (max-width: 760px) {
   .hubspot-form-wrapper {
-    width: 100%;
-    max-width: 100%;
     margin: 25px 0;
   }
 }
